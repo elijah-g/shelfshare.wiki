@@ -1,0 +1,288 @@
+
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ShelfShare
+User Guide
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Version:         V2.0
+Date:              26-May-2019
+Number:        1
+Author:           Elijah Glass, Luke, Glen
+ 
+ 
+ 
+Commercial - in – Confidence
+
+ 
+Table of Contents
+ 
+ 
+
+1        Create Account    3
+1.1 Create New Account    3
+1.2 Select Create Account    3
+1.3 Verify Email    4
+1.4 Reset Password    4
+2 Login    5
+2.1 Delete Account.    5
+3 Main navigation bar    6
+4 List a Book for Borrowing or Lending    6
+4.1 Find a book    6
+4.2 Lend a book    7
+4.3 Profile Page    8
+5 Communicating with a Lender or Borrower    9
+5.1 Send a message    9
+5.2 Receive and reply to a message    9
+6 Complete transaction    10
+6.1 Mark transaction as confirmed    10
+6.2 Rate the transaction    11
+
+
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1        Create Account
+Only once you have created an account will you be able to Borrow and Lend books with other students.
+
+1.1 Create New Account
+Navigate to https://shelfshare-happyluke.c9users.io/Login.php
+
+
+
+
+
+
+The login page will allow you to login, reset your password or create a new account.
+
+
+
+
+
+
+1.2 Select Create Account
+
+
+
+Create your account by entering your Email, First Name, Last Name, Postcode and Password. 
+
+These are mandatory fields and will be used to match you with Borrowers or Lenders close by.
+Read and accept the terms and conditions for using ShelfShare.
+
+Select Submit.
+1.3 Verify Email
+
+An email will be sent to your email address used to register your account. You will need to select the link in this email to verify your account. Once you have verified your email, you will be able to log into ShelfShare
+
+
+
+
+1.4 Reset Password
+
+
+
+
+In the event that you have forgotten your password, select the reset password link. An email will be sent to your email address with a link to the password reset page.
+
+
+
+
+
+
+
+
+
+2 Login
+Once you have created an account, you can then login and complete your profile. There are no mandatory fields to complete in the profile, however with more information that you provide, your matches will be more accurate.
+
+Select  your image. The image is not shown to users browsing through the app, however you may select your own photo or an image representing yourself.
+
+Select Gender. This is for future use, it will allow a user to filter results based on gender for the purpose of finding a meeting place for a book exchange.
+
+Address. To provide a more accurate match than just postcode, Note the your address is not disclosed to a borrower or lender at any time.
+
+State and School. Matching will give priority to students of the same school, use the state and school filter to select your current school.
+
+
+After adding to your profile, select Save Changes
+
+
+
+
+2.1 Delete Account.
+ Select this to delete your entire account. Note that deleting your account will delete all of your book listings and any communication records, both current and historical. Deleting your account cannot be recovered.
+
+
+3 Main navigation bar
+The main navigation bar allows a user to access all functions of the application. 
+
+
+Selecting the ShelfShare logo will take a user back to the main profile screen, the profile screen will give details of all books requested and listed.
+
+Select the links Find a Book or Lend a Book in order to find or lend books respectively.
+
+The Bell icon indicates if you have any unread messages.
+
+The User icon, will toggle between the account settings page and the profile page.
+
+The Logout link will log you out the application.
+
+
+
+
+4 List a Book for Borrowing or Lending
+
+4.1 Find a book
+
+Select Find a Book
+
+In the search bar, insert any information relating to the book you require, this can be ISBN, Title, Author or parts of each.
+
+Select Search
+
+
+
+
+The search results will be sorted by most relevant match and will include rich information relating to the book. Find the book you are requiring and click the Select Button.
+
+
+
+
+
+
+
+
+
+
+
+
+
+By selecting a book, all relevant information will be compared against the existing books listed for lending. If a match is found you will be notified (see section xxx below), if no match is found you will be returned to your profile page.
+
+
+
+
+
+
+
+
+
+4.2 Lend a book
+
+This function works very similar to the Find a Book process.
+
+Select Lend a Book
+
+In the search bar, insert any information relating to the book you placing on loan, this can be ISBN, Title, Author or parts of each.
+
+Select Search
+
+The search results will be sorted by most relevant match and will include rich information relating to the book. Find the book you are requiring and click the Select Button.
+
+By selecting a book, all relevant information will be compared against the existing books listed. If a match is found you will be notified (see section 5 below), if no match is found you will be returned to your profile page.
+
+
+
+4.3 Profile Page
+The profile page is the main screen of the application, it gives you details of all books that you have listed for lending, and also books that are searching for. 
+
+ 
+
+
+
+Edit a book listing: select the pencil icon to edit a listing
+
+Delete a book select the bin icon to remove a listing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5 Communicating with a Lender or Borrower
+Upon selecting a book from the search - either for listing a book or requiring a book. The matching algorithm will run to determine if there are any relevant matches.
+
+If matches are found, the user can initiate a messaging conversation.
+5.1 Send a message
+If a match is found, click the link to initiate the messaging system. The messaging system is similar to Facebook or WhatsApp Messaging. 
+
+Enter your message to the lender and select send.
+ 
+
+
+
+
+
+5.2 Receive and reply to a message
+The notification icon will alert you to any unread messages. Select the bell icon to open up your notifications. 
+
+
+Unread notifications will have clear text, read notifications will be indicated by grey text.
+
+Select the link in the notification to open the message.
+
+
+
+6 Complete transaction
+It is the responsibility of the Lender and Borrower to arrange for the book to be exchanged. Once the exchange of books has occurred, the transaction can be marked as complete in the system and both the Lender and Borrower can give a rating to the other party.
+6.1 Mark transaction as confirmed
+Once the book has been exchanged, both borrower and lender are required to confirm the exchange of the book.
+
+Only when both borrower and lender have confirmed the exchange will the rating ability become enabled
+
+
+
+
+
+
+6.2 Rate the transaction
+
+Leave a rating out of 5 stars for the borrower or lender. 
+Rating the trade will close the process and flag the books are traded and complete.
